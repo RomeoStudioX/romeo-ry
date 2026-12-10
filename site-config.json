@@ -1,0 +1,33 @@
+{
+  "_ملاحظة": "هذا الملف تعدّله على الاستضافة مباشرة وتحدّث الصفحة — بدون كود وبدون إعادة بناء. أي حقل تحذفه يرجع للقيمة الأصلية.",
+
+  "socials": {
+    "discord": "https://discord.gg/ry1",
+    "discordServer": "https://discord.gg/ry1",
+    "youtube": "https://youtube.com/@romeory7",
+    "tiktok": "https://www.tiktok.com/@romeo_ry1"
+  },
+
+  "apps": {
+    "delta-ios": {
+      "version": "2.7488",
+      "installUrl": "itms-services://?action=download-manifest&url=https://deltaexecutor.filesadda.com/manifest%28Delta-v7488%29.plist",
+      "installLabel": "تثبيت على الآيفون",
+      "directUrl": "https://deltaexecutor.filesadda.com/Delta-v2.7488.ipa",
+      "directLabel": "تحميل ملف IPA مباشر",
+      "guaranteedUrl": "https://delta.bz/",
+      "working": true,
+      "statusLabel": "يعمل الآن"
+    },
+    "delta-android": {
+      "version": "2.748.1526",
+      "installUrl": "https://delta.filenetwork.vip/file/Delta-2.748.1526-02.apk",
+      "installLabel": "تحميل ملف APK",
+      "mirrorUrl": "https://www.mediafire.com/file/wnpaefog3r9qevh/Delta-2.748.1526-02.apk/file",
+      "mirrorLabel": "رابط احتياطي",
+      "guaranteedUrl": "https://delta.bz/",
+      "working": true,
+      "statusLabel": "يعمل الآن"
+    }
+  }
+}
