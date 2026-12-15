@@ -57,7 +57,7 @@ function normalizePcItem(input: PcItemInput, index: number): AppItem {
     features: Array.isArray(input.features) ? input.features.filter(Boolean) : [],
     platform: 'pc',
     version: input.version || '',
-    image: input.image || `${import.meta.env.BASE_URL}generated/pc-card.jpg`,
+    image: input.image || `${import.meta.env.BASE_URL}romeo-logo.jpg`,
     icon: input.icon || `${import.meta.env.BASE_URL}icon-192.png`,
     status: input.status === 'soon' ? 'soon' : 'live',
     working: input.working !== false,
