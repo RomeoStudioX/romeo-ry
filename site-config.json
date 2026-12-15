@@ -1,0 +1,83 @@
+{
+  "_ملاحظة": "هذا الملف تعدّله على الاستضافة مباشرة وتحدّث الصفحة — بدون كود وبدون إعادة بناء. أي حقل تحذفه يرجع للقيمة الأصلية.",
+  "_قسم_الكمبيوتر": "قسم pc تحت: تقدر تغيّر العنوان والوصف، وتضيف بطاقات جديدة داخل items (كل بطاقة نفس حقول أندرويد/آيفون) أو تحذف البطاقات كلها وتكتب بطاقاتك. لو تبي تخفي القسم كامل: \"enabled\": false",
+
+  "socials": {
+    "discord": "https://discord.gg/ry1",
+    "discordServer": "https://discord.gg/ry1",
+    "youtube": "https://youtube.com/@romeory7",
+    "tiktok": "https://www.tiktok.com/@romeo_ry1"
+  },
+
+  "apps": {
+    "delta-ios": {
+      "version": "2.7488",
+      "installUrl": "itms-services://?action=download-manifest&url=https://deltaexecutor.filesadda.com/manifest%28Delta-v7488%29.plist",
+      "installLabel": "تثبيت على الآيفون",
+      "directUrl": "https://deltaexecutor.filesadda.com/Delta-v2.7488.ipa",
+      "directLabel": "تحميل ملف IPA مباشر",
+      "guaranteedUrl": "https://delta.bz/",
+      "working": true,
+      "statusLabel": "يعمل الآن"
+    },
+    "delta-android": {
+      "version": "2.748.1526",
+      "installUrl": "https://www.mediafire.com/file/wnpaefog3r9qevh/Delta-2.748.1526-02.apk/file",
+      "installLabel": "تحميل ملف APK",
+      "mirrorUrl": "https://delta.filenetwork.vip/file/Delta-2.748.1526-02.apk",
+      "mirrorLabel": "رابط احتياطي (المصدر الأصلي)",
+      "guaranteedUrl": "https://delta.bz/",
+      "working": true,
+      "statusLabel": "يعمل الآن"
+    }
+  },
+
+  "pc": {
+    "enabled": true,
+    "title": "هاكات الكمبيوتر",
+    "subtitle": "نسخ الكمبيوتر والبرامج المساعدة — روابط مباشرة، وشرح تشغيل على ويندوز بخطوات واضحة.",
+    "note": "كل ما في هذا القسم تقدر تعدّله من هذا الملف — بدون كود وبدون إعادة بناء.",
+    "steps": [
+      {
+        "title": "نزّل محاكي أندرويد",
+        "body": "ثبّت أي محاكي أندرويد على ويندوز (مثل LDPlayer أو BlueStacks)، وفعّل Virtualization من إعدادات النظام للأداء الأفضل."
+      },
+      {
+        "title": "حمّل ملف دلتا من الزر فوق",
+        "body": "اضغط زر التحميل وانتظر ينتهي التنزيل، بعدها اسحب الملف داخل نافذة المحاكي."
+      },
+      {
+        "title": "ثبّت وافتح",
+        "body": "داخل المحاكي اضغط الملف ← تثبيت ← افتح دلتا، وسجّل الدخول وابدأ استخدام المكتبة."
+      }
+    ],
+    "items": [
+      {
+        "slug": "pc-delta",
+        "name": "دلتا — ويندوز",
+        "nameEn": "Delta Executor · Windows",
+        "tagline": "تشغيل دلتا على الكمبيوتر عبر محاكي أندرويد — نفس الملف ونفس المكتبة.",
+        "description": "نسخة الكمبيوتر من دلتا: تنزّل ملف التطبيق وتشغّله داخل محاكي أندرويد على ويندوز، وتحصل على نفس المكتبة ونفس السكربتات اللي في نسخة الجوال. الخطوات: نزّل المحاكي ← ثبّت الملف ← افتح دلتا. تأكد إن جهازك 64-bit ومفعّل فيه Virtualization من إعدادات النظام للحصول على أفضل أداء.",
+        "features": [
+          "نفس مكتبة السكربتات — على شاشة الكمبيوتر",
+          "تشتغل عبر محاكي أندرويد (خطوات موضّحة تحت)",
+          "ملف واحد — بدون تعقيد وبدون كمبيوتر ثاني"
+        ],
+        "version": "2.748.1526",
+        "size": "APK · للمحاكي",
+        "installUrl": "https://www.mediafire.com/file/wnpaefog3r9qevh/Delta-2.748.1526-02.apk/file",
+        "installLabel": "تحميل ملف الكمبيوتر",
+        "mirrorUrl": "https://delta.filenetwork.vip/file/Delta-2.748.1526-02.apk",
+        "mirrorLabel": "رابط احتياطي",
+        "guaranteedUrl": "https://delta.bz/",
+        "guaranteedLabel": "المصدر الرسمي",
+        "guaranteedNote": "نفس المصدر المعتمد لنسخة الجوال",
+        "working": true,
+        "statusLabel": "يعمل الآن",
+        "requirements": "ويندوز 10/11 · 64-bit",
+        "source": "delta.bz",
+        "badge": "جديد"
+      }
+    ]
+  }
+}
