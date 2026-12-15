@@ -17,7 +17,7 @@
       "directLabel": "تحميل ملف IPA مباشر",
       "guaranteedUrl": "https://delta.bz/",
       "working": true,
-      "statusLabel": "يعمل الآن"
+      "statusLabel": "لا يعمل الان"
     },
     "delta-android": {
       "version": "2.748.1526",
