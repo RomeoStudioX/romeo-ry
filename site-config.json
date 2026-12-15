@@ -16,7 +16,7 @@
       "directUrl": "https://deltaexecutor.filesadda.com/Delta-v2.7488.ipa",
       "directLabel": "تحميل ملف IPA مباشر",
       "guaranteedUrl": "https://delta.bz/",
-      "working": Red,
+      "working": true,
       "statusLabel": "لا يعمل الان"
     },
     "delta-android": {
