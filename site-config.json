@@ -10,16 +10,16 @@
   },
 
   "apps": {
-    "delta-ios": {
-      "version": "2.750",
-      "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
-      "installLabel": "تثبيت على الآيفون",
-    "directUrl":"https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa"
-    "directLabel": "تحميل ملف IPA"
-    "guaranteedUrl": "https://delta.bz/",
-    "working": true,
-      "statusLabel": "يعمل الان"
-    },
+"delta-ios": {
+  "version": "2.750",
+  "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
+  "installLabel": "تثبيت على الآيفون",
+  "directUrl": "https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa",
+  "directLabel": "تحميل ملف IPA",
+  "guaranteedUrl": "https://delta.bz/",
+  "working": true,
+  "statusLabel": "يعمل الان"
+},
     "delta-android": {
       "version": "2.750",
       "installUrl": "https://www.mediafire.com/file/6470xgg7e1e75rp/Delta-2.750.2046-02.apk/file",
