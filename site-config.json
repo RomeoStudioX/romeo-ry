@@ -18,7 +18,7 @@
       "directLabel": "تحميل ملف IPA مباشر",
       "guaranteedUrl": "https://delta.bz/",
       "working": true,
-      "statusLabel": "لا يعمل الان"
+      "statusLabel": "يعمل الان"
     },
     "delta-android": {
       "version": "2.750",
