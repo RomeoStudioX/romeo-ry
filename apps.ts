@@ -2,7 +2,7 @@ export const SITE = {
   name: 'Romeo',
   nameAr: 'روميو',
   brand: 'ROMEO FAMILY',
-  tagline: 'أدواتك في مكان واحد — مجانًا.',
+  tagline: 'هاكاتك في مكان واحد — مجانًا.',
   url: 'https://romeostudiox.github.io/romeo-ry/',
   year: 2026,
   logo: `${import.meta.env.BASE_URL}romeo-logo.jpg`,
