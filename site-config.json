@@ -14,7 +14,7 @@
       "version": "2.750",
       "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
       "installLabel": "تثبيت على الآيفون",
-      "directUrl": "https://deltaexecutor.filesadda.com/Delta-v2.7488.ipa",
+
       "directLabel": "تحميل ملف IPA مباشر",
       "guaranteedUrl": "https://delta.bz/",
       "working": true,
