@@ -28,7 +28,7 @@ export default function Hero() {
           </span>
 
           <h1 className="fs-hero mt-5 font-title font-semibold text-ice-strong">
-            كل أدواتك،
+            كل هاكاتك،
             <br />
             <span className="accent-text">في مكان واحد.</span>
           </h1>
