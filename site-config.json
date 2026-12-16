@@ -15,7 +15,7 @@
       "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
       "installLabel": "تثبيت على الآيفون",
       "guaranteedUrl": "https://delta.bz/",
-  
+    "working": true,
       "statusLabel": "يعمل الان"
     },
     "delta-android": {
