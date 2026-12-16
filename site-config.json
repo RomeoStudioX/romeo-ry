@@ -11,8 +11,8 @@
 
   "apps": {
     "delta-ios": {
-      "version": "2.7488",
-      "installUrl": "itms-services://?action=download-manifest&url=https://deltaexecutor.filesadda.com/manifest%28Delta-v7488%29.plist",
+      "version": "2.750",
+      "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
       "installLabel": "تثبيت على الآيفون",
       "directUrl": "https://deltaexecutor.filesadda.com/Delta-v2.7488.ipa",
       "directLabel": "تحميل ملف IPA مباشر",
