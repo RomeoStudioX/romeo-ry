@@ -15,7 +15,7 @@
       "installUrl": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
       "installLabel": "تثبيت على الآيفون",
     "directUrl":"
-    "directLabel": "تحميل ملف IPA
+    "directLabel": "تحميل ملف IPA"
     "guaranteedUrl": "https://delta.bz/",
     "working": true,
       "statusLabel": "يعمل الان"
